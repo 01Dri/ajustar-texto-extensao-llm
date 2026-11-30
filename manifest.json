@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Ajustar meu texto",
+  "version": "1.0.0",
+  "description": "Corrige e melhora o texto selecionado usando LLM.",
+  "permissions": ["contextMenus", "activeTab", "scripting", "storage"],
+  "host_permissions": ["https://*/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "options_page": "options.html"
+}

@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Ajustar meu texto</title>
+<style>
+  body{font:14px system-ui;max-width:720px;margin:24px auto;padding:0 16px}
+  label{display:block;margin-top:14px;font-weight:600}
+  input,textarea{width:100%;box-sizing:border-box;padding:6px;font:inherit}
+  textarea{height:260px}
+  button{margin-top:16px;padding:8px 16px}
+</style>
+<h2>Ajustar meu texto</h2>
+<label>Base URL (compatível com OpenAI)<input id="baseUrl"></label>
+<label>API key<input id="apiKey" type="password"></label>
+<label>Modelo<input id="model"></label>
+<label>System prompt<textarea id="systemPrompt"></textarea></label>
+<button id="salvar">Salvar</button> <span id="ok"></span>
+<script type="module" src="options.js"></script>
